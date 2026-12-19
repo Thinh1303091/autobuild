@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "autobuild",
+  "version": "${version}",
+  "name": "AutoBuild",
+  "description": "Builds the loaded Litematica schematic block by block, walks to the next part and buys missing blocks from /ah.",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "dev.autobuild.AutoBuildAddon"
+    ]
+  },
+  "custom": {
+    "meteor-client:color": "72,220,179",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "fabricloader": ">=0.18.0",
+    "minecraft": ["${mc_version}"],
+    "meteor-client": "*",
+    "litematica": "*",
+    "malilib": "*"
+  }
+}
